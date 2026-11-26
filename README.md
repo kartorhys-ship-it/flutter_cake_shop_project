@@ -31,6 +31,7 @@ Widget tests ครอบคลุมการเปิดแอปไปยั�
 - `lib/cake_shops.dart` ข้อมูลตัวอย่างของร้าน
 - `assets/images/` ภาพต้นฉบับจาก `resource-flutter-cake-shop-project.rar`
 - `assets/fonts/` ฟอนต์ Kanit และไฟล์สัญญาอนุญาต SIL Open Font License
+- [Workflow](workflow/CONTEXT.md) รวมข้อกำหนด โครงสร้างการพัฒนา และ [ผลการตรวจสอบ](workflow/03-verification/results.md)
 
 ข้อมูลร้านเป็นข้อมูลเพื่อการเรียนตามโจทย์ ลิงก์ เวลาเปิดปิด และเบอร์โทรอาจเปลี่ยนได้ [Figma mockup](https://www.figma.com/design/dDfSU6xj7OqYc8WXSyXXYm/Project--flutter_cake_shop_app?node-id=0-1)
 
