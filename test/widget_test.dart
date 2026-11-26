@@ -18,11 +18,16 @@ void main() {
     await tester.pumpWidget(const CakeShopApp());
     expect(find.byType(SplashScreenUI), findsOneWidget);
     expect(find.text('CAKE CALL FAST'), findsOneWidget);
+    final credit = find.text(
+      'Created by Chadil Bumrungpong\nStudent ID: 6819110013',
+    );
+    expect(credit, findsOneWidget);
 
     await tester.pump(const Duration(seconds: 2));
     await tester.pumpAndSettle();
     expect(find.byType(SplashScreenUI), findsNothing);
     expect(find.byType(CakeShopListUI), findsOneWidget);
+    expect(credit, findsNothing);
     expect(
       find.image(const AssetImage('assets/images/ck06.png')),
       findsWidgets,
